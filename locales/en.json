@@ -1,0 +1,51 @@
+{
+  "nav": {
+    "work": "WORK",
+    "capabilities": "CAPABILITIES",
+    "architecture": "ARCHITECTURE",
+    "credentials": "CREDENTIALS",
+    "admin": "ADMIN CMS",
+    "cta": "BOOK BRIEFING"
+  },
+  "hero": {
+    "status": "SYSTEM STATUS",
+    "optimal": "OPTIMAL",
+    "enterLab": "ENTER THE LAB",
+    "scroll": "DESCEND INTO SPACE"
+  },
+  "manifesto": {
+    "eyebrow": "01 / ARCHITECTURAL MANIFESTO",
+    "c1": "INCEPTION",
+    "c1d": "Precision systems engineered from first principles.",
+    "c2": "TRANSCENDENCE",
+    "c2d": "Atmospheric UX paired with zero-compromise performance.",
+    "c3": "SOVEREIGNTY",
+    "c3d": "Self-reliant architecture ready for global scale."
+  },
+  "capabilities": {
+    "eyebrow": "02 / SPATIAL 3D CAPABILITIES",
+    "prism": "LUMINOUS COSMIC PRISMS",
+    "mesh": "INTERACTIVE NEURAL SYSTEM MESHES",
+    "terminal": "AI SYSTEM INFERENCE"
+  },
+  "projects": {
+    "eyebrow": "03 / FLOATING 3D DEVICE SHOWCASE",
+    "viewCase": "CASE STUDY",
+    "liveDemo": "LIVE SANDBOX"
+  },
+  "architecture": {
+    "eyebrow": "04 / FLAGSHIP ARCHITECTURE BLUEPRINT",
+    "title": "ENTERPRISE NEURAL TOPOLOGY v4.0"
+  },
+  "credentials": {
+    "eyebrow": "05 / EXECUTIVE CREDENTIALS & GITHUB MATRIX",
+    "heatmap": "GITHUB CONTRIBUTIONS",
+    "code": "RECENT ARCHITECTURE CODE",
+    "awards": "VERIFIED CREDENTIALS"
+  },
+  "cta": {
+    "eyebrow": "06 / DEEP SPACE HORIZON",
+    "send": "SEND BRIEFING",
+    "backTop": "BACK TO TOP"
+  }
+}
