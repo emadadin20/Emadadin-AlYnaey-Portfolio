@@ -4,9 +4,9 @@ import fs from 'node:fs';
 
 const dataSrc = fs.readFileSync('lib/data/defaultPortfolio.ts', 'utf8');
 
-test('1. package.json uses Next.js 15.2.0, React 19, TypeScript 5.7, Supabase & Zod', () => {
+test('1. package.json uses Next.js 15.5.x, React 19, TypeScript 5.7, Supabase & Zod', () => {
   const pkg = JSON.parse(fs.readFileSync('package.json', 'utf8'));
-  assert.equal(pkg.dependencies.next, '15.2.0');
+  assert.equal(pkg.dependencies.next, '15.5.29');
   assert.equal(pkg.dependencies.react, '19.0.0');
   assert.ok(pkg.dependencies['@supabase/supabase-js']);
   assert.ok(pkg.dependencies.zod);
